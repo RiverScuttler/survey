@@ -1,0 +1,46 @@
+
+
+body{
+				background: #bfffea;
+				font-family: verdana;
+				text-align: center;
+}
+form{
+				background: #fff;
+				max-width: 270px;
+				margin: 50px auto;
+				padding: 30px 10px;
+				box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.5);
+}
+.form-control{
+				text-align: left;
+				margin-bottom: 10px;
+}
+.form-control input,
+.form-control select,
+.form-control textarea{
+				border: 1px solid #888;
+				border-radius: 2px;
+				font-family: inherit;
+				padding: 5px;
+				display: block;
+				width: 95%;
+}
+.form-control input[type="radio"],
+.form-control checkbox[type="checkbox"]{
+				display: inline-block;
+				width: auto;
+}
+
+button{
+				height: 30px;
+				width: 100%;
+			 color: #444;
+				font-size: 14px;
+				border-radius: 2px;
+				border: 1px solid #888;
+				background: #bfffea;
+}
+
+
+
